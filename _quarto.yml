@@ -7,20 +7,29 @@ book:
   author: "Tom Baladrón"
   date: "6/1/2026"
   chapters:
-    - index.qmd
-    - intro.qmd
-    - summary.qmd
+    - part: Introducción
+      chapters:
+      - index.qmd
+      - 1-01-setup-rstudio.qmd
+    - part: Programación
+      chapters:
+      - 2-01-tipos-datos.qmd
+      - 2-02-loop.qmd
+    - part: R base
+      chapters:
+      - 3-01-variables.qmd
+    - part: tidyverse
+      chapters:
+      - 4-01-logica-tidy.qmd
     - references.qmd
-
 bibliography: references.bib
+
 
 format:
   html:
     theme:
       - cosmo
       - brand
-  pdf:
-    documentclass: scrreprt
 
 editor: visual
 
