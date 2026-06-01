@@ -1,0 +1,29 @@
+project:
+  type: book
+
+book:
+  title: "Programming with R"
+  author: "Tom Baladrón"
+  date: "6/1/2026"
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - summary.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+
+editor: visual
+
+execute:
+  echo: false
+  warning: false
+  output: asis
